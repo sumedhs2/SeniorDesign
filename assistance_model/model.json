@@ -1,0 +1,56 @@
+{
+  "schema_version": 1,
+  "sample_rate_hz": 25,
+  "window_seconds": 30,
+  "scales": [
+    0.05277593424540627,
+    0.0015307977039058628,
+    0.3546567274472064,
+    0.19238420038861298
+  ],
+  "centroids": {
+    "baseline": [
+      0.028746866271354705,
+      0.0008723328541459034,
+      0.05130106581772898,
+      0.005022229576476959
+    ],
+    "physical": [
+      0.06794243932970875,
+      0.0028565302804289356,
+      0.5775226290631219,
+      0.26310260827675763
+    ],
+    "stress": [
+      0.07635918532025697,
+      0.002233713260324314,
+      0.18558454855535622,
+      0.02403490446432397
+    ]
+  },
+  "threshold": 0.9344139687359758,
+  "validation": {
+    "source": "VitaStress laboratory tasks",
+    "training_participants": 12,
+    "calibration_participants": 5,
+    "test_participants": 4,
+    "test_by_task": {
+      "baseline": {
+        "windows": 76,
+        "flagged": 13
+      },
+      "physical": {
+        "windows": 48,
+        "flagged": 4
+      },
+      "speaking": {
+        "windows": 36,
+        "flagged": 14
+      },
+      "cognitive": {
+        "windows": 37,
+        "flagged": 11
+      }
+    }
+  }
+}
