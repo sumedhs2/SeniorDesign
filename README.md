@@ -1,37 +1,30 @@
-# Steady | Wearable Assistance Cue
+# Steady: Wearable sensing for a service-dog cue
 
-**Iowa State University Senior Design · Team sdmay27-09 · Sumedh Singh**
+Steady is an Iowa State University senior design project by Team sdmay27-09, in collaboration with America's VetDogs and BAE Systems. The prototype streams wearable signals to a phone, estimates physiological arousal, and is designed to cue a vibration actuator in a service dog's vest. [Official project and team page](https://sdmay27-09.sd.ece.iastate.edu/#teammembers)
 
-Steady explores whether wearable pulse and motion signals can cue a trained service dog to assist a veteran experiencing elevated arousal. The team project pairs a human wearable with a vibration actuator in the dog's vest. Iowa State's project page describes the collaboration with America's VetDogs and BAE Systems.
+## My part
 
-[Official project website and team](https://sdmay27-09.sd.ece.iastate.edu/#teammembers)
+I worked on the EmotiBit Bluetooth firmware, signal processing, and model evaluation. EmotiBit is the primary wearable. The live path uses 25 Hz green PPG and three-axis acceleration, which the Galaxy Watch 5 backup can also provide. I evaluated EDA and skin temperature in a separate multimodal model.
 
-## My contributions
+The live classifier combines resting-baseline features with a compact temporal convolutional network. It scores a 20-second window every five seconds. Signal quality, persistence, and cooldown determine whether the system can issue a cue.
 
-- **EmotiBit BLE firmware and tools.** Adapted the ESP32 firmware to stream green photoplethysmography (PPG) and three-axis acceleration. Built a Python receiver and a simulated packet source to exercise the transport.
-- **Signal processing and edge inference.** Built a hybrid classifier combining calibrated physiological features and a compact temporal convolutional network. It evaluates 20-second windows every five seconds and uses a signal-quality gate, persistence, and cooldown to control cueing.
-- **Validation across studies.** Compared pulse and motion with a multimodal EmotiBit lab configuration that adds electrodermal activity and skin temperature. Used subject-disjoint folds and whole-study holdouts to measure transfer across collection conditions.
+## What the validation showed
 
-## Results
+The pulse-and-motion model reached **82.1% three-class balanced accuracy** and **0.886 ROC-AUC** for elevated arousal in subject-disjoint cross-validation across 118 participants. Mean binary balanced accuracy fell to **61.6%** when each study was held out in turn. The drop informed which signals we kept in the live model. These are research-task results from a non-diagnostic prototype.
 
-The shared PPG and motion model reached **82.1% three-class balanced accuracy** and **0.886 elevated-arousal ROC-AUC** in subject-disjoint cross-validation on 118 participants. Strict leave-one-dataset-out performance was **61.6% mean binary balanced accuracy**. These are research-task results for a non-diagnostic prototype. The model verification report covers the datasets, operating thresholds, and limitations.
+## Explore the project
 
-## Repository guide
+- [EmotiBit BLE firmware and receiver](EmotiBit-BLE/)
+- [Model verification report](emotibit_ptsd_model/docs/MODEL_VERIFICATION_AND_JUSTIFICATION.md)
+- [Training and inference code](emotibit_ptsd_model/)
+- [Earlier cross-study experiments](Stage6_Multidataset_Research/)
+- [Portable assistance model](assistance_model/)
 
-| Directory | Contents |
-| --- | --- |
-| [EmotiBit-BLE](EmotiBit-BLE/) | Firmware snapshot, BLE decoder, receiver, and build instructions |
-| [emotibit_ptsd_model](emotibit_ptsd_model/) | Training, feature extraction, model artifacts, and [validation write-up](emotibit_ptsd_model/docs/MODEL_VERIFICATION_AND_JUSTIFICATION.md) |
-| [Stage6_Multidataset_Research](Stage6_Multidataset_Research/) | Earlier model experiments and selected aggregate results |
-| [assistance_model](assistance_model/) | Earlier portable model and synthetic demonstration |
-
-## Run the demos
-
-From the repository root, run the Python receiver simulation and portable model demonstration.
+Run the packet simulation and the earlier portable model with:
 
 ```sh
 python EmotiBit-BLE/receive.py --simulate
 python assistance_model/demo.py
 ```
 
-Use the [firmware README](EmotiBit-BLE/README.md) for hardware build instructions. The upstream EmotiBit firmware license and revision are preserved in the firmware directory and UPSTREAM_COMMIT file.
+The [firmware build guide](EmotiBit-BLE/README.md) describes the ESP32 target and the BLE packet format. The upstream EmotiBit revision and license are documented with the firmware.
