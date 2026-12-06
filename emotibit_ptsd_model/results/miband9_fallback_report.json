@@ -1,0 +1,38 @@
+{
+  "hr_only_w20s": {
+    "n_windows": 36071,
+    "n_subjects": 118,
+    "balanced_acc_3class": 0.6011,
+    "hyper_roc_auc": 0.6994,
+    "hyper_recall": 0.4875,
+    "base_fpr_as_hyper": 0.2896,
+    "phys_fpr_as_hyper": 0.1891
+  },
+  "hr_motion_w20s": {
+    "n_windows": 36071,
+    "n_subjects": 118,
+    "balanced_acc_3class": 0.7712,
+    "hyper_roc_auc": 0.8433,
+    "hyper_recall": 0.6669,
+    "base_fpr_as_hyper": 0.2839,
+    "phys_fpr_as_hyper": 0.0528
+  },
+  "hr_only_w30s": {
+    "n_windows": 34641,
+    "n_subjects": 118,
+    "balanced_acc_3class": 0.6358,
+    "hyper_roc_auc": 0.7341,
+    "hyper_recall": 0.5302,
+    "base_fpr_as_hyper": 0.2494,
+    "phys_fpr_as_hyper": 0.176
+  },
+  "hr_motion_w30s": {
+    "n_windows": 34641,
+    "n_subjects": 118,
+    "balanced_acc_3class": 0.7868,
+    "hyper_roc_auc": 0.8521,
+    "hyper_recall": 0.6871,
+    "base_fpr_as_hyper": 0.264,
+    "phys_fpr_as_hyper": 0.048
+  }
+}

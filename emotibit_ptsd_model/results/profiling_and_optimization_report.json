@@ -1,0 +1,175 @@
+{
+  "cpu_profiling_single_thread": {
+    "ble": {
+      "feature_dim": 34,
+      "params": {
+        "mlp": 4611,
+        "tcn": 12443
+      },
+      "macs_per_inference": {
+        "mlp": 4320,
+        "tcn": 305480
+      },
+      "artifact_sizes_kb": {
+        "hgbt_joblib": 2383.8,
+        "mlp_fp32_scripted": 37.7,
+        "mlp_int8_scripted": 32.9,
+        "tcn_fp32_scripted": 100.4
+      },
+      "feature_extraction_cpu": {
+        "mean_ms": 1.4699,
+        "p50_ms": 1.464,
+        "p95_ms": 1.5297
+      },
+      "hgbt_cpu": {
+        "mean_ms": 4.6262,
+        "p50_ms": 4.6266,
+        "p95_ms": 4.6846
+      },
+      "mlp_fp32_cpu": {
+        "mean_ms": 0.0732,
+        "p50_ms": 0.072,
+        "p95_ms": 0.0799
+      },
+      "mlp_int8_cpu": {
+        "mean_ms": 0.1642,
+        "p50_ms": 0.1609,
+        "p95_ms": 0.173
+      },
+      "tcn_fp32_cpu": {
+        "mean_ms": 0.6603,
+        "p50_ms": 0.659,
+        "p95_ms": 0.6786
+      },
+      "tcn_int8_cpu": {
+        "mean_ms": 0.8312,
+        "p50_ms": 0.826,
+        "p95_ms": 0.8488
+      }
+    },
+    "wifi": {
+      "feature_dim": 54,
+      "params": {
+        "mlp": 5891,
+        "tcn": 16023
+      },
+      "macs_per_inference": {
+        "mlp": 5600,
+        "tcn": 324216
+      },
+      "artifact_sizes_kb": {
+        "hgbt_joblib": 2466.1,
+        "mlp_fp32_scripted": 43.8,
+        "mlp_int8_scripted": 35.1,
+        "tcn_fp32_scripted": 138.1
+      },
+      "feature_extraction_cpu": {
+        "mean_ms": 1.7792,
+        "p50_ms": 1.7784,
+        "p95_ms": 1.824
+      },
+      "hgbt_cpu": {
+        "mean_ms": 4.6341,
+        "p50_ms": 4.634,
+        "p95_ms": 4.688
+      },
+      "mlp_fp32_cpu": {
+        "mean_ms": 0.0746,
+        "p50_ms": 0.0727,
+        "p95_ms": 0.082
+      },
+      "mlp_int8_cpu": {
+        "mean_ms": 0.1657,
+        "p50_ms": 0.1628,
+        "p95_ms": 0.176
+      },
+      "tcn_fp32_cpu": {
+        "mean_ms": 1.0633,
+        "p50_ms": 1.0588,
+        "p95_ms": 1.0943
+      },
+      "tcn_int8_cpu": {
+        "mean_ms": 1.2505,
+        "p50_ms": 1.2453,
+        "p95_ms": 1.284
+      }
+    }
+  },
+  "ppg_sampling_rate_ablation": {
+    "ppg_25hz": {
+      "n_windows": 18233,
+      "balanced_acc_3class": 0.8065,
+      "hyper_roc_auc": 0.875
+    },
+    "ppg_12_5hz": {
+      "n_windows": 18233,
+      "balanced_acc_3class": 0.8183,
+      "hyper_roc_auc": 0.8911
+    }
+  },
+  "tensor_g1_analytical_power": {
+    "note": "Analytical estimate derived from measured single-thread compute timings + published Pixel 6 / Tensor G1 (4614 mAh / 17.76 Wh) and BLE/Wi-Fi radio power budgets; not measured on physical Tensor G1 silicon.",
+    "scenarios": [
+      {
+        "scenario": "Wi-Fi + Hybrid (TCN+HGBT), 60s win / 5s stride",
+        "est_tensor_g1_a55_compute_ms": 20.93,
+        "compute_duty_cycle_pct": 0.419,
+        "est_compute_avg_mw": 0.921,
+        "est_radio_avg_mw": 240.0,
+        "est_total_avg_mw": 240.92,
+        "est_24h_energy_mwh": 5782.1,
+        "est_24h_pixel6_battery_pct": 32.55
+      },
+      {
+        "scenario": "Wi-Fi + Hybrid (TCN+HGBT), 20s win / 5s stride (recommended Wi-Fi)",
+        "est_tensor_g1_a55_compute_ms": 20.93,
+        "compute_duty_cycle_pct": 0.419,
+        "est_compute_avg_mw": 0.921,
+        "est_radio_avg_mw": 220.0,
+        "est_total_avg_mw": 220.92,
+        "est_24h_energy_mwh": 5302.1,
+        "est_24h_pixel6_battery_pct": 29.85
+      },
+      {
+        "scenario": "BLE Unbatched (33 pkt/s) + Hybrid, 20s win / 5s stride",
+        "est_tensor_g1_a55_compute_ms": 18.92,
+        "compute_duty_cycle_pct": 0.378,
+        "est_compute_avg_mw": 0.832,
+        "est_radio_avg_mw": 24.0,
+        "est_total_avg_mw": 24.83,
+        "est_24h_energy_mwh": 596.0,
+        "est_24h_pixel6_battery_pct": 3.35
+      },
+      {
+        "scenario": "BLE Batched (4 pkt/s) + Hybrid, 20s win / 5s stride (recommended BLE)",
+        "est_tensor_g1_a55_compute_ms": 18.92,
+        "compute_duty_cycle_pct": 0.378,
+        "est_compute_avg_mw": 0.832,
+        "est_radio_avg_mw": 5.5,
+        "est_total_avg_mw": 6.33,
+        "est_24h_energy_mwh": 152.0,
+        "est_24h_pixel6_battery_pct": 0.86
+      },
+      {
+        "scenario": "BLE Batched + TinyMLP-INT8, 20s win / 5s stride",
+        "est_tensor_g1_a55_compute_ms": 4.58,
+        "compute_duty_cycle_pct": 0.092,
+        "est_compute_avg_mw": 0.201,
+        "est_radio_avg_mw": 5.5,
+        "est_total_avg_mw": 5.7,
+        "est_24h_energy_mwh": 136.8,
+        "est_24h_pixel6_battery_pct": 0.77
+      },
+      {
+        "scenario": "BLE Batched + TinyMLP-INT8, Adaptive (10s calm / 5s active)",
+        "est_tensor_g1_a55_compute_ms": 4.58,
+        "compute_duty_cycle_pct": 0.054,
+        "est_compute_avg_mw": 0.118,
+        "est_radio_avg_mw": 4.5,
+        "est_total_avg_mw": 4.62,
+        "est_24h_energy_mwh": 110.8,
+        "est_24h_pixel6_battery_pct": 0.62
+      }
+    ]
+  }
+}

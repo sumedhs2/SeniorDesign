@@ -1,0 +1,362 @@
+{
+  "rr_coverage": {
+    "baseline_ppg_acc": 360,
+    "baseline_with_rr": 344,
+    "cognitive_ppg_acc": 166,
+    "cognitive_with_rr": 89,
+    "physical_ppg_acc": 296,
+    "speaking_ppg_acc": 190,
+    "speaking_with_rr": 46,
+    "physical_with_rr": 1
+  },
+  "participants_with_rr_windows": 21,
+  "matched_participants": 19,
+  "matched_windows_by_task": {
+    "baseline": 303,
+    "cognitive": 148,
+    "physical": 264,
+    "speaking": 172
+  },
+  "exercise_validation_flag_rate_target": 0.15,
+  "models": {
+    "ppg_acc": {
+      "default": {
+        "stress_flag_rate_by_task": {
+          "baseline": 0.1254125412541254,
+          "cognitive": 0.4189189189189189,
+          "physical": 0.3522727272727273,
+          "speaking": 0.6802325581395349
+        },
+        "balanced_accuracy": 0.6282400115011502,
+        "predictions_by_task": {
+          "baseline": {
+            "baseline": 265,
+            "stress": 38
+          },
+          "cognitive": {
+            "stress": 62,
+            "baseline": 82,
+            "physical": 4
+          },
+          "physical": {
+            "stress": 93,
+            "physical": 119,
+            "baseline": 52
+          },
+          "speaking": {
+            "stress": 117,
+            "baseline": 45,
+            "physical": 10
+          }
+        }
+      },
+      "tuned": {
+        "stress_flag_rate_by_task": {
+          "baseline": 0.06930693069306931,
+          "cognitive": 0.28378378378378377,
+          "physical": 0.15151515151515152,
+          "speaking": 0.47674418604651164
+        },
+        "balanced_accuracy": 0.618403090309031,
+        "predictions_by_task": {
+          "baseline": {
+            "baseline": 276,
+            "stress": 21,
+            "physical": 6
+          },
+          "cognitive": {
+            "stress": 42,
+            "baseline": 95,
+            "physical": 11
+          },
+          "physical": {
+            "physical": 147,
+            "stress": 40,
+            "baseline": 77
+          },
+          "speaking": {
+            "stress": 82,
+            "baseline": 67,
+            "physical": 23
+          }
+        }
+      },
+      "threshold_by_held_out_participant": {
+        "0a73ef1b-da67-43ff-b61a-f98c151be799": 0.9115663932968316,
+        "3e775b57-fe47-4346-bd23-bb210471ad55": 1.0585374672045667,
+        "3f27501c-233d-4a28-875b-f0d46fa49a92": 0.9853458577440104,
+        "3f62db18-84c7-41a6-81ad-7b2132255267": 0.9922494444144382,
+        "464cc459-d71f-479f-8c12-2b93022df94f": 0.9130257237670656,
+        "46b09d4a-63b9-4ba0-a33b-075ee018fce9": 1.00026092550773,
+        "623f620e-ba02-4979-8153-162f66ec494e": 0.9342052663108216,
+        "7bb4dafd-5a92-4aef-91e1-d634b40bc353": 0.8980932489330747,
+        "840e79d3-bb53-4f48-b898-7fb622dd551e": 0.980735840851717,
+        "87bf2ae1-0139-4d6e-b958-875980601bd4": 0.9642711486932483,
+        "89ba6f89-e2c4-4516-9c90-5a01f44cc17c": 1.0230742491826408,
+        "937503f7-259d-43ff-a6fa-a4df1ea9de95": 0.9743783558068344,
+        "a360c459-4ed8-44c5-a6ac-666d0a9d9d77": 0.949538660231939,
+        "b61f4c2a-38b3-4c6f-b0d7-046cdbb430e8": 0.9674819692411691,
+        "c5a60768-7702-4b1e-8905-893ab64a7624": 0.9693119242708432,
+        "d9af7d23-895b-4afd-b9ce-91f93be0a9ce": 0.9697720986050613,
+        "ddca342b-d3ad-46c9-b8a1-fbec6c1a88d2": 0.8815369905322683,
+        "f64f9403-7c0e-4e68-9dd4-7974beb49354": 0.9018581321352581,
+        "f9513e4b-07b1-4e16-8bea-d3fea020f9c4": 0.8468114105442104
+      }
+    },
+    "ppg_acc_rr": {
+      "default": {
+        "stress_flag_rate_by_task": {
+          "baseline": 0.15841584158415842,
+          "cognitive": 0.6148648648648649,
+          "physical": 0.3409090909090909,
+          "speaking": 0.7209302325581395
+        },
+        "balanced_accuracy": 0.6613770752075208,
+        "predictions_by_task": {
+          "baseline": {
+            "baseline": 253,
+            "stress": 48,
+            "physical": 2
+          },
+          "cognitive": {
+            "stress": 91,
+            "baseline": 53,
+            "physical": 4
+          },
+          "physical": {
+            "stress": 90,
+            "physical": 126,
+            "baseline": 48
+          },
+          "speaking": {
+            "stress": 124,
+            "physical": 12,
+            "baseline": 36
+          }
+        }
+      },
+      "tuned": {
+        "stress_flag_rate_by_task": {
+          "baseline": 0.10891089108910891,
+          "cognitive": 0.5,
+          "physical": 0.14772727272727273,
+          "speaking": 0.5523255813953488
+        },
+        "balanced_accuracy": 0.6612401865186519,
+        "predictions_by_task": {
+          "baseline": {
+            "baseline": 262,
+            "stress": 33,
+            "physical": 8
+          },
+          "cognitive": {
+            "stress": 74,
+            "physical": 11,
+            "baseline": 63
+          },
+          "physical": {
+            "physical": 156,
+            "stress": 39,
+            "baseline": 69
+          },
+          "speaking": {
+            "stress": 95,
+            "physical": 26,
+            "baseline": 51
+          }
+        }
+      },
+      "threshold_by_held_out_participant": {
+        "0a73ef1b-da67-43ff-b61a-f98c151be799": 0.7583469101092117,
+        "3e775b57-fe47-4346-bd23-bb210471ad55": 0.8457297951718994,
+        "3f27501c-233d-4a28-875b-f0d46fa49a92": 0.8547142189546263,
+        "3f62db18-84c7-41a6-81ad-7b2132255267": 0.8617975600314541,
+        "464cc459-d71f-479f-8c12-2b93022df94f": 0.7593923886794095,
+        "46b09d4a-63b9-4ba0-a33b-075ee018fce9": 0.8658780728482788,
+        "623f620e-ba02-4979-8153-162f66ec494e": 0.8071030624430027,
+        "7bb4dafd-5a92-4aef-91e1-d634b40bc353": 0.7625442692344722,
+        "840e79d3-bb53-4f48-b898-7fb622dd551e": 0.8895364399320935,
+        "87bf2ae1-0139-4d6e-b958-875980601bd4": 0.7932543661681244,
+        "89ba6f89-e2c4-4516-9c90-5a01f44cc17c": 0.8790058758549776,
+        "937503f7-259d-43ff-a6fa-a4df1ea9de95": 0.8619765915215023,
+        "a360c459-4ed8-44c5-a6ac-666d0a9d9d77": 0.774710020872549,
+        "b61f4c2a-38b3-4c6f-b0d7-046cdbb430e8": 0.8262899354398345,
+        "c5a60768-7702-4b1e-8905-893ab64a7624": 0.8875985240877906,
+        "d9af7d23-895b-4afd-b9ce-91f93be0a9ce": 0.8371252136417799,
+        "ddca342b-d3ad-46c9-b8a1-fbec6c1a88d2": 0.7232812646315255,
+        "f64f9403-7c0e-4e68-9dd4-7974beb49354": 0.7540954239431581,
+        "f9513e4b-07b1-4e16-8bea-d3fea020f9c4": 0.700043821809494
+      }
+    },
+    "ppg_acc_calibrated": {
+      "default": {
+        "stress_flag_rate_by_task": {
+          "baseline": 0.11221122112211221,
+          "cognitive": 0.42567567567567566,
+          "physical": 0.3446969696969697,
+          "speaking": 0.6046511627906976
+        },
+        "balanced_accuracy": 0.621728110311031,
+        "predictions_by_task": {
+          "baseline": {
+            "baseline": 267,
+            "stress": 34,
+            "physical": 2
+          },
+          "cognitive": {
+            "stress": 63,
+            "baseline": 80,
+            "physical": 5
+          },
+          "physical": {
+            "physical": 122,
+            "stress": 91,
+            "baseline": 51
+          },
+          "speaking": {
+            "stress": 104,
+            "baseline": 53,
+            "physical": 15
+          }
+        }
+      },
+      "tuned": {
+        "stress_flag_rate_by_task": {
+          "baseline": 0.07260726072607261,
+          "cognitive": 0.2702702702702703,
+          "physical": 0.1590909090909091,
+          "speaking": 0.436046511627907
+        },
+        "balanced_accuracy": 0.6173789253925392,
+        "predictions_by_task": {
+          "baseline": {
+            "baseline": 279,
+            "stress": 22,
+            "physical": 2
+          },
+          "cognitive": {
+            "stress": 40,
+            "baseline": 98,
+            "physical": 10
+          },
+          "physical": {
+            "physical": 151,
+            "stress": 42,
+            "baseline": 71
+          },
+          "speaking": {
+            "stress": 75,
+            "baseline": 68,
+            "physical": 29
+          }
+        }
+      },
+      "threshold_by_held_out_participant": {
+        "0a73ef1b-da67-43ff-b61a-f98c151be799": 0.8225015969098077,
+        "3e775b57-fe47-4346-bd23-bb210471ad55": 0.7696307513997365,
+        "3f27501c-233d-4a28-875b-f0d46fa49a92": 0.8319272406831208,
+        "3f62db18-84c7-41a6-81ad-7b2132255267": 0.9164324900141898,
+        "464cc459-d71f-479f-8c12-2b93022df94f": 0.8423812550879166,
+        "46b09d4a-63b9-4ba0-a33b-075ee018fce9": 0.9214649256889098,
+        "623f620e-ba02-4979-8153-162f66ec494e": 0.8334554673772916,
+        "7bb4dafd-5a92-4aef-91e1-d634b40bc353": 0.8879902321404088,
+        "840e79d3-bb53-4f48-b898-7fb622dd551e": 0.886153681578989,
+        "87bf2ae1-0139-4d6e-b958-875980601bd4": 0.8555081889563567,
+        "89ba6f89-e2c4-4516-9c90-5a01f44cc17c": 0.9447560274159919,
+        "937503f7-259d-43ff-a6fa-a4df1ea9de95": 0.8754181408542954,
+        "a360c459-4ed8-44c5-a6ac-666d0a9d9d77": 0.8332359825749036,
+        "b61f4c2a-38b3-4c6f-b0d7-046cdbb430e8": 0.8503651449360499,
+        "c5a60768-7702-4b1e-8905-893ab64a7624": 0.9243433553422405,
+        "d9af7d23-895b-4afd-b9ce-91f93be0a9ce": 0.8607142900717601,
+        "ddca342b-d3ad-46c9-b8a1-fbec6c1a88d2": 0.7387714872249918,
+        "f64f9403-7c0e-4e68-9dd4-7974beb49354": 0.8271684318293373,
+        "f9513e4b-07b1-4e16-8bea-d3fea020f9c4": 0.7732017772198554
+      }
+    },
+    "ppg_acc_rr_calibrated": {
+      "default": {
+        "stress_flag_rate_by_task": {
+          "baseline": 0.13861386138613863,
+          "cognitive": 0.6351351351351351,
+          "physical": 0.29924242424242425,
+          "speaking": 0.6395348837209303
+        },
+        "balanced_accuracy": 0.6693081808180817,
+        "predictions_by_task": {
+          "baseline": {
+            "baseline": 258,
+            "physical": 3,
+            "stress": 42
+          },
+          "cognitive": {
+            "stress": 94,
+            "baseline": 47,
+            "physical": 7
+          },
+          "physical": {
+            "physical": 137,
+            "stress": 79,
+            "baseline": 48
+          },
+          "speaking": {
+            "baseline": 42,
+            "stress": 110,
+            "physical": 20
+          }
+        }
+      },
+      "tuned": {
+        "stress_flag_rate_by_task": {
+          "baseline": 0.09900990099009901,
+          "cognitive": 0.5,
+          "physical": 0.14772727272727273,
+          "speaking": 0.5348837209302325
+        },
+        "balanced_accuracy": 0.6746543404340434,
+        "predictions_by_task": {
+          "baseline": {
+            "baseline": 269,
+            "physical": 4,
+            "stress": 30
+          },
+          "cognitive": {
+            "stress": 74,
+            "baseline": 63,
+            "physical": 11
+          },
+          "physical": {
+            "physical": 163,
+            "stress": 39,
+            "baseline": 62
+          },
+          "speaking": {
+            "baseline": 48,
+            "physical": 32,
+            "stress": 92
+          }
+        }
+      },
+      "threshold_by_held_out_participant": {
+        "0a73ef1b-da67-43ff-b61a-f98c151be799": 0.6247752741916479,
+        "3e775b57-fe47-4346-bd23-bb210471ad55": 0.6320512252577887,
+        "3f27501c-233d-4a28-875b-f0d46fa49a92": 0.5932169767961764,
+        "3f62db18-84c7-41a6-81ad-7b2132255267": 0.7078250282068199,
+        "464cc459-d71f-479f-8c12-2b93022df94f": 0.5647233105614922,
+        "46b09d4a-63b9-4ba0-a33b-075ee018fce9": 0.6969533284816329,
+        "623f620e-ba02-4979-8153-162f66ec494e": 0.5961392142521931,
+        "7bb4dafd-5a92-4aef-91e1-d634b40bc353": 0.6630900426702291,
+        "840e79d3-bb53-4f48-b898-7fb622dd551e": 0.6511559648010481,
+        "87bf2ae1-0139-4d6e-b958-875980601bd4": 0.6363393124233349,
+        "89ba6f89-e2c4-4516-9c90-5a01f44cc17c": 0.6895990959980609,
+        "937503f7-259d-43ff-a6fa-a4df1ea9de95": 0.6373667928545383,
+        "a360c459-4ed8-44c5-a6ac-666d0a9d9d77": 0.6177280950417487,
+        "b61f4c2a-38b3-4c6f-b0d7-046cdbb430e8": 0.6325739396384682,
+        "c5a60768-7702-4b1e-8905-893ab64a7624": 0.7631026345759074,
+        "d9af7d23-895b-4afd-b9ce-91f93be0a9ce": 0.6420399759979798,
+        "ddca342b-d3ad-46c9-b8a1-fbec6c1a88d2": 0.49947582326444984,
+        "f64f9403-7c0e-4e68-9dd4-7974beb49354": 0.6032298712450093,
+        "f9513e4b-07b1-4e16-8bea-d3fea020f9c4": 0.5301412797302429
+      }
+    }
+  }
+}

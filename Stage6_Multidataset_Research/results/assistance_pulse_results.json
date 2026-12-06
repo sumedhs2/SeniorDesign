@@ -1,0 +1,58 @@
+{
+  "participants": 21,
+  "exercise_calibration_target": 0.15,
+  "coverage": {
+    "baseline": {
+      "windows": 360,
+      "pulse_estimate": 252
+    },
+    "cognitive": {
+      "windows": 166,
+      "pulse_estimate": 23
+    },
+    "physical": {
+      "windows": 296,
+      "pulse_estimate": 97
+    },
+    "speaking": {
+      "windows": 190,
+      "pulse_estimate": 2
+    }
+  },
+  "baseline": {
+    "baseline": {
+      "windows": 360,
+      "flagged": 33
+    },
+    "cognitive": {
+      "windows": 166,
+      "flagged": 50
+    },
+    "physical": {
+      "windows": 296,
+      "flagged": 50
+    },
+    "speaking": {
+      "windows": 190,
+      "flagged": 99
+    }
+  },
+  "with_pulse": {
+    "baseline": {
+      "windows": 360,
+      "flagged": 38
+    },
+    "cognitive": {
+      "windows": 166,
+      "flagged": 54
+    },
+    "physical": {
+      "windows": 296,
+      "flagged": 48
+    },
+    "speaking": {
+      "windows": 190,
+      "flagged": 101
+    }
+  }
+}

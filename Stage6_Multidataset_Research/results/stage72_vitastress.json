@@ -1,0 +1,469 @@
+{
+  "participants": 21,
+  "windows_by_task": {
+    "baseline": 360,
+    "cognitive": 166,
+    "physical": 296,
+    "speaking": 190
+  },
+  "participant_audit": {
+    "0a73ef1b-da67-43ff-b61a-f98c151be799": {
+      "candidate_windows": {
+        "baseline": 19,
+        "cognitive": 9,
+        "physical": 16,
+        "speaking": 9
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "cognitive": 9,
+        "physical": 16,
+        "speaking": 9
+      },
+      "issues": []
+    },
+    "3e775b57-fe47-4346-bd23-bb210471ad55": {
+      "candidate_windows": {
+        "baseline": 19,
+        "physical": 16,
+        "speaking": 9,
+        "cognitive": 9
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "physical": 16,
+        "speaking": 9,
+        "cognitive": 9
+      },
+      "issues": []
+    },
+    "3f27501c-233d-4a28-875b-f0d46fa49a92": {
+      "candidate_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "physical": 16
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "physical": 16
+      },
+      "issues": [
+        "cognitive: ambiguous boundary"
+      ]
+    },
+    "3f62db18-84c7-41a6-81ad-7b2132255267": {
+      "candidate_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "cognitive": 10,
+        "physical": 11
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "cognitive": 10,
+        "physical": 11
+      },
+      "issues": []
+    },
+    "464cc459-d71f-479f-8c12-2b93022df94f": {
+      "candidate_windows": {
+        "baseline": 19,
+        "cognitive": 9,
+        "speaking": 9,
+        "physical": 16
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "cognitive": 9,
+        "speaking": 9,
+        "physical": 16
+      },
+      "issues": []
+    },
+    "46b09d4a-63b9-4ba0-a33b-075ee018fce9": {
+      "candidate_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "cognitive": 9
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "cognitive": 9
+      },
+      "issues": [
+        "physical: ambiguous boundary"
+      ]
+    },
+    "623f620e-ba02-4979-8153-162f66ec494e": {
+      "candidate_windows": {
+        "baseline": 19,
+        "cognitive": 10,
+        "speaking": 9
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "cognitive": 10,
+        "speaking": 9
+      },
+      "issues": [
+        "physical: ambiguous boundary"
+      ]
+    },
+    "6df1a4f9-d7c5-44d2-bbf8-be12af2e59b9": {
+      "candidate_windows": {
+        "physical": 17,
+        "speaking": 9,
+        "cognitive": 9
+      },
+      "retained_windows": {
+        "physical": 17,
+        "speaking": 9,
+        "cognitive": 9
+      },
+      "issues": [
+        "baseline: ambiguous boundary"
+      ]
+    },
+    "7bb4dafd-5a92-4aef-91e1-d634b40bc353": {
+      "candidate_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "physical": 16
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "physical": 16
+      },
+      "issues": [
+        "cognitive: Invalid isoformat string: ''"
+      ]
+    },
+    "840e79d3-bb53-4f48-b898-7fb622dd551e": {
+      "candidate_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "physical": 16,
+        "cognitive": 9
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "physical": 16,
+        "cognitive": 9
+      },
+      "issues": []
+    },
+    "87bf2ae1-0139-4d6e-b958-875980601bd4": {
+      "candidate_windows": {
+        "baseline": 19,
+        "physical": 15,
+        "cognitive": 9,
+        "speaking": 9
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "physical": 15,
+        "cognitive": 9,
+        "speaking": 9
+      },
+      "issues": []
+    },
+    "89ba6f89-e2c4-4516-9c90-5a01f44cc17c": {
+      "candidate_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "cognitive": 9,
+        "physical": 16
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "cognitive": 9,
+        "physical": 16
+      },
+      "issues": []
+    },
+    "937503f7-259d-43ff-a6fa-a4df1ea9de95": {
+      "candidate_windows": {
+        "baseline": 18,
+        "speaking": 9,
+        "cognitive": 9,
+        "physical": 16
+      },
+      "retained_windows": {
+        "baseline": 18,
+        "speaking": 9,
+        "cognitive": 9,
+        "physical": 16
+      },
+      "issues": []
+    },
+    "a360c459-4ed8-44c5-a6ac-666d0a9d9d77": {
+      "candidate_windows": {
+        "baseline": 19,
+        "cognitive": 10,
+        "physical": 16,
+        "speaking": 9
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "cognitive": 10,
+        "physical": 16,
+        "speaking": 9
+      },
+      "issues": []
+    },
+    "a5e823ad-b229-49de-bcba-1b77b6e455d0": {
+      "candidate_windows": {
+        "physical": 15,
+        "cognitive": 9,
+        "speaking": 9
+      },
+      "retained_windows": {
+        "physical": 15,
+        "cognitive": 9,
+        "speaking": 9
+      },
+      "issues": [
+        "baseline: baseline exceeds 15-minute audit limit"
+      ]
+    },
+    "b61f4c2a-38b3-4c6f-b0d7-046cdbb430e8": {
+      "candidate_windows": {
+        "baseline": 19,
+        "cognitive": 9,
+        "speaking": 9,
+        "physical": 16
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "cognitive": 9,
+        "speaking": 9,
+        "physical": 16
+      },
+      "issues": []
+    },
+    "c5a60768-7702-4b1e-8905-893ab64a7624": {
+      "candidate_windows": {
+        "baseline": 19,
+        "physical": 16,
+        "cognitive": 9,
+        "speaking": 9
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "physical": 16,
+        "cognitive": 9,
+        "speaking": 9
+      },
+      "issues": []
+    },
+    "d9af7d23-895b-4afd-b9ce-91f93be0a9ce": {
+      "candidate_windows": {
+        "baseline": 19,
+        "physical": 15,
+        "speaking": 9,
+        "cognitive": 10
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "physical": 15,
+        "speaking": 9,
+        "cognitive": 10
+      },
+      "issues": []
+    },
+    "ddca342b-d3ad-46c9-b8a1-fbec6c1a88d2": {
+      "candidate_windows": {
+        "baseline": 19,
+        "physical": 16,
+        "speaking": 9
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "physical": 16,
+        "speaking": 9
+      },
+      "issues": [
+        "cognitive: ambiguous boundary"
+      ]
+    },
+    "f64f9403-7c0e-4e68-9dd4-7974beb49354": {
+      "candidate_windows": {
+        "baseline": 19,
+        "speaking": 10,
+        "cognitive": 9,
+        "physical": 16
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "speaking": 10,
+        "cognitive": 9,
+        "physical": 16
+      },
+      "issues": []
+    },
+    "f9513e4b-07b1-4e16-8bea-d3fea020f9c4": {
+      "candidate_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "physical": 15,
+        "cognitive": 9
+      },
+      "retained_windows": {
+        "baseline": 19,
+        "speaking": 9,
+        "physical": 15,
+        "cognitive": 9
+      },
+      "issues": []
+    }
+  },
+  "models": {
+    "ppg_and_acc": {
+      "balanced_accuracy": 0.6263069249024306,
+      "recall": {
+        "baseline": 0.8638888888888889,
+        "physical": 0.4391891891891892,
+        "stress": 0.5758426966292135
+      },
+      "confusion": {
+        "baseline": {
+          "baseline": 311,
+          "stress": 48,
+          "physical": 1
+        },
+        "physical": {
+          "stress": 98,
+          "physical": 130,
+          "baseline": 68
+        },
+        "stress": {
+          "stress": 205,
+          "baseline": 140,
+          "physical": 11
+        }
+      },
+      "predictions_by_task": {
+        "baseline": {
+          "baseline": 311,
+          "stress": 48,
+          "physical": 1
+        },
+        "cognitive": {
+          "stress": 73,
+          "baseline": 91,
+          "physical": 2
+        },
+        "physical": {
+          "stress": 98,
+          "physical": 130,
+          "baseline": 68
+        },
+        "speaking": {
+          "stress": 132,
+          "baseline": 49,
+          "physical": 9
+        }
+      }
+    },
+    "ppg": {
+      "balanced_accuracy": 0.5558842550415584,
+      "recall": {
+        "baseline": 0.8694444444444445,
+        "physical": 0.4527027027027027,
+        "stress": 0.3455056179775281
+      },
+      "confusion": {
+        "baseline": {
+          "baseline": 313,
+          "stress": 38,
+          "physical": 9
+        },
+        "physical": {
+          "physical": 134,
+          "baseline": 89,
+          "stress": 73
+        },
+        "stress": {
+          "stress": 123,
+          "physical": 88,
+          "baseline": 145
+        }
+      },
+      "predictions_by_task": {
+        "baseline": {
+          "baseline": 313,
+          "stress": 38,
+          "physical": 9
+        },
+        "cognitive": {
+          "stress": 48,
+          "physical": 29,
+          "baseline": 89
+        },
+        "physical": {
+          "physical": 134,
+          "baseline": 89,
+          "stress": 73
+        },
+        "speaking": {
+          "stress": 75,
+          "baseline": 56,
+          "physical": 59
+        }
+      }
+    },
+    "acc": {
+      "balanced_accuracy": 0.5677683301278806,
+      "recall": {
+        "baseline": 0.8416666666666667,
+        "physical": 0.42905405405405406,
+        "stress": 0.43258426966292135
+      },
+      "confusion": {
+        "baseline": {
+          "baseline": 303,
+          "stress": 54,
+          "physical": 3
+        },
+        "physical": {
+          "stress": 164,
+          "physical": 127,
+          "baseline": 5
+        },
+        "stress": {
+          "baseline": 192,
+          "stress": 154,
+          "physical": 10
+        }
+      },
+      "predictions_by_task": {
+        "baseline": {
+          "baseline": 303,
+          "stress": 54,
+          "physical": 3
+        },
+        "cognitive": {
+          "baseline": 131,
+          "stress": 33,
+          "physical": 2
+        },
+        "physical": {
+          "stress": 164,
+          "physical": 127,
+          "baseline": 5
+        },
+        "speaking": {
+          "baseline": 61,
+          "stress": 121,
+          "physical": 8
+        }
+      }
+    }
+  }
+}

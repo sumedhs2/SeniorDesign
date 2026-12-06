@@ -1,0 +1,28 @@
+{
+  "ble_synthetic_20_subjects": {
+    "mode": "ble",
+    "n_synthetic_subjects": 20,
+    "hyperarousal_episode_detection_rate": 1.0,
+    "median_onset_detection_delay_s": 25.0,
+    "exercise_classified_physical_rate": 1.0,
+    "baseline_false_vest_triggers": 0,
+    "exercise_false_vest_triggers": 0,
+    "artifact_rejected_rate": 0.9056,
+    "artifact_false_vest_triggers": 0,
+    "dropout_rejected_rate": 1.0,
+    "dropout_false_vest_triggers": 0
+  },
+  "wifi_synthetic_20_subjects": {
+    "mode": "wifi",
+    "n_synthetic_subjects": 20,
+    "hyperarousal_episode_detection_rate": 1.0,
+    "median_onset_detection_delay_s": 27.5,
+    "exercise_classified_physical_rate": 0.997,
+    "baseline_false_vest_triggers": 12,
+    "exercise_false_vest_triggers": 1,
+    "artifact_rejected_rate": 0.9056,
+    "artifact_false_vest_triggers": 0,
+    "dropout_rejected_rate": 1.0,
+    "dropout_false_vest_triggers": 0
+  }
+}

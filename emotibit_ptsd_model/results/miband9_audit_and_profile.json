@@ -1,0 +1,290 @@
+{
+  "bundle_path": "app/src/main/assets/miband9_bundle.json",
+  "bundle_kb": 932.4,
+  "mlp_ptl_kb": 24.0,
+  "n_subjects": 118,
+  "n_windows": 36071,
+  "class_counts": {
+    "baseline": 15250,
+    "physical": 10585,
+    "hyperarousal": 10236
+  },
+  "dataset_breakdown": {
+    "CATSA": {
+      "n_subjects": 49,
+      "n_windows": 5782
+    },
+    "INDUCED": {
+      "n_subjects": 35,
+      "n_windows": 16209
+    },
+    "VITASTRESS": {
+      "n_subjects": 19,
+      "n_windows": 5577
+    },
+    "WESAD": {
+      "n_subjects": 15,
+      "n_windows": 8503
+    }
+  },
+  "op_thresh": 0.65,
+  "cv_5fold_3class": {
+    "hgbt": {
+      "balanced_acc_3class": 0.7712,
+      "raw_acc_3class": 0.7639,
+      "hyper_roc_auc": 0.8433,
+      "hyper_recall": 0.6669,
+      "base_fpr_as_hyper": 0.2839,
+      "phys_fpr_as_hyper": 0.0528
+    },
+    "mlp": {
+      "balanced_acc_3class": 0.7732,
+      "raw_acc_3class": 0.7616,
+      "hyper_roc_auc": 0.8417,
+      "hyper_recall": 0.6905,
+      "base_fpr_as_hyper": 0.31,
+      "phys_fpr_as_hyper": 0.0415
+    },
+    "hybrid_65_35": {
+      "balanced_acc_3class": 0.7824,
+      "raw_acc_3class": 0.7738,
+      "hyper_roc_auc": 0.8534,
+      "hyper_recall": 0.6867,
+      "base_fpr_as_hyper": 0.2812,
+      "phys_fpr_as_hyper": 0.0436
+    }
+  },
+  "cv_5fold_binary_hyper_vs_rest": {
+    "hgbt_at_argmax": {
+      "binary_balanced_acc": 0.7388,
+      "raw_accuracy": 0.7699,
+      "roc_auc": 0.8433,
+      "recall_sensitivity": 0.6669,
+      "specificity": 0.8108,
+      "precision": 0.5827,
+      "f1": 0.6219,
+      "calm_only_specificity": 0.7161,
+      "exercise_only_specificity": 0.9472
+    },
+    "hybrid_at_argmax": {
+      "binary_balanced_acc": 0.7514,
+      "raw_accuracy": 0.7794,
+      "roc_auc": 0.8534,
+      "recall_sensitivity": 0.6867,
+      "specificity": 0.8161,
+      "precision": 0.5967,
+      "f1": 0.6386,
+      "calm_only_specificity": 0.7188,
+      "exercise_only_specificity": 0.9564
+    },
+    "hybrid_at_op_thresh": {
+      "binary_balanced_acc": 0.697,
+      "raw_accuracy": 0.784,
+      "roc_auc": 0.8534,
+      "recall_sensitivity": 0.4959,
+      "specificity": 0.8982,
+      "precision": 0.6587,
+      "f1": 0.5658,
+      "calm_only_specificity": 0.8426,
+      "exercise_only_specificity": 0.9783
+    }
+  },
+  "lodo_per_study": {
+    "CATSA": {
+      "n_subjects": 49,
+      "n_windows": 5782,
+      "hgbt_at_argmax": {
+        "binary_balanced_acc": 0.5854,
+        "raw_accuracy": 0.5808,
+        "roc_auc": 0.6137,
+        "recall_sensitivity": 0.5774,
+        "specificity": 0.5935,
+        "precision": 0.8408,
+        "f1": 0.6846,
+        "calm_only_specificity": 0.5935,
+        "exercise_only_specificity": NaN
+      },
+      "hybrid_at_argmax": {
+        "binary_balanced_acc": 0.5856,
+        "raw_accuracy": 0.6276,
+        "roc_auc": 0.616,
+        "recall_sensitivity": 0.6585,
+        "specificity": 0.5127,
+        "precision": 0.8341,
+        "f1": 0.736,
+        "calm_only_specificity": 0.5127,
+        "exercise_only_specificity": NaN
+      },
+      "hybrid_at_op_thresh": {
+        "binary_balanced_acc": 0.5784,
+        "raw_accuracy": 0.5019,
+        "roc_auc": 0.616,
+        "recall_sensitivity": 0.4457,
+        "specificity": 0.711,
+        "precision": 0.8516,
+        "f1": 0.5851,
+        "calm_only_specificity": 0.711,
+        "exercise_only_specificity": NaN
+      }
+    },
+    "INDUCED": {
+      "n_subjects": 35,
+      "n_windows": 16209,
+      "hgbt_at_argmax": {
+        "binary_balanced_acc": 0.729,
+        "raw_accuracy": 0.6303,
+        "roc_auc": 0.7488,
+        "recall_sensitivity": 0.8571,
+        "specificity": 0.6008,
+        "precision": 0.2186,
+        "f1": 0.3484,
+        "calm_only_specificity": 0.279,
+        "exercise_only_specificity": 0.7931
+      },
+      "hybrid_at_argmax": {
+        "binary_balanced_acc": 0.7398,
+        "raw_accuracy": 0.6293,
+        "roc_auc": 0.7857,
+        "recall_sensitivity": 0.8834,
+        "specificity": 0.5962,
+        "precision": 0.2218,
+        "f1": 0.3546,
+        "calm_only_specificity": 0.2617,
+        "exercise_only_specificity": 0.7961
+      },
+      "hybrid_at_op_thresh": {
+        "binary_balanced_acc": 0.7213,
+        "raw_accuracy": 0.6876,
+        "roc_auc": 0.7857,
+        "recall_sensitivity": 0.7651,
+        "specificity": 0.6775,
+        "precision": 0.2362,
+        "f1": 0.361,
+        "calm_only_specificity": 0.4177,
+        "exercise_only_specificity": 0.8329
+      }
+    },
+    "VITASTRESS": {
+      "n_subjects": 19,
+      "n_windows": 5577,
+      "hgbt_at_argmax": {
+        "binary_balanced_acc": 0.5388,
+        "raw_accuracy": 0.6382,
+        "roc_auc": 0.7098,
+        "recall_sensitivity": 0.2291,
+        "specificity": 0.8485,
+        "precision": 0.4375,
+        "f1": 0.3008,
+        "calm_only_specificity": 0.9508,
+        "exercise_only_specificity": 0.7168
+      },
+      "hybrid_at_argmax": {
+        "binary_balanced_acc": 0.5201,
+        "raw_accuracy": 0.6202,
+        "roc_auc": 0.6486,
+        "recall_sensitivity": 0.208,
+        "specificity": 0.8322,
+        "precision": 0.3893,
+        "f1": 0.2712,
+        "calm_only_specificity": 0.9522,
+        "exercise_only_specificity": 0.6776
+      },
+      "hybrid_at_op_thresh": {
+        "binary_balanced_acc": 0.4864,
+        "raw_accuracy": 0.6141,
+        "roc_auc": 0.6486,
+        "recall_sensitivity": 0.0882,
+        "specificity": 0.8846,
+        "precision": 0.2821,
+        "f1": 0.1344,
+        "calm_only_specificity": 0.9773,
+        "exercise_only_specificity": 0.7652
+      }
+    },
+    "WESAD": {
+      "n_subjects": 15,
+      "n_windows": 8503,
+      "hgbt_at_argmax": {
+        "binary_balanced_acc": 0.5216,
+        "raw_accuracy": 0.4721,
+        "roc_auc": 0.5129,
+        "recall_sensitivity": 0.6117,
+        "specificity": 0.4315,
+        "precision": 0.2384,
+        "f1": 0.343,
+        "calm_only_specificity": 0.4315,
+        "exercise_only_specificity": NaN
+      },
+      "hybrid_at_argmax": {
+        "binary_balanced_acc": 0.5567,
+        "raw_accuracy": 0.5022,
+        "roc_auc": 0.5634,
+        "recall_sensitivity": 0.6561,
+        "specificity": 0.4574,
+        "precision": 0.2602,
+        "f1": 0.3726,
+        "calm_only_specificity": 0.4574,
+        "exercise_only_specificity": NaN
+      },
+      "hybrid_at_op_thresh": {
+        "binary_balanced_acc": 0.5517,
+        "raw_accuracy": 0.6065,
+        "roc_auc": 0.5634,
+        "recall_sensitivity": 0.452,
+        "specificity": 0.6514,
+        "precision": 0.2739,
+        "f1": 0.3411,
+        "calm_only_specificity": 0.6514,
+        "exercise_only_specificity": NaN
+      }
+    }
+  },
+  "lodo_mean_hybrid_bacc_argmax": 0.6006,
+  "lodo_mean_hybrid_bacc_op": 0.5845,
+  "lodo_mean_hybrid_auc": 0.6534,
+  "performance": {
+    "feature_dim_calibrated": 24,
+    "hgbt_trees": 600,
+    "hgbt_total_nodes": 31148,
+    "mlp_params": 3971,
+    "mlp_macs": 3680,
+    "feature_extraction_cpu_ms": {
+      "mean_ms": 0.1706,
+      "p50_ms": 0.1682,
+      "p95_ms": 0.1783
+    },
+    "hgbt_cpu_ms": {
+      "mean_ms": 3.6398,
+      "p50_ms": 3.6382,
+      "p95_ms": 3.6779
+    },
+    "mlp_fp32_cpu_ms": {
+      "mean_ms": 0.0737,
+      "p50_ms": 0.0724,
+      "p95_ms": 0.0807
+    },
+    "mlp_int8_cpu_ms": {
+      "mean_ms": 0.1603,
+      "p50_ms": 0.1573,
+      "p95_ms": 0.1701
+    },
+    "tensor_g1_analytical": {
+      "est_a55_total_compute_ms": 10.88,
+      "compute_duty_cycle_pct": 0.218,
+      "est_compute_avg_mw": 0.479,
+      "est_ble_1hz_plus_phone_acc_mw_range": [
+        10.0,
+        14.0
+      ],
+      "est_total_avg_mw_range": [
+        10.48,
+        14.48
+      ],
+      "est_24h_pixel6_battery_pct_range": [
+        1.42,
+        1.96
+      ],
+      "note": "Analytical Tensor G1 / Pixel 6 (17.76 Wh) estimate from single-thread x86 timing with 2.8x A55 factor; phone SENSOR_DELAY_GAME accelerometer dominates compute by >20x."
+    }
+  }
+}
